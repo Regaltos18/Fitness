@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Personal fitness goal tracker with real-time activity analytics, progress projections, and cloud-synced workout logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
